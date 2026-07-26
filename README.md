@@ -12,19 +12,19 @@ Pharmacy and business school don't usually share a portfolio. Mine does — beca
 ## Featured Projects
 
 ![Health Data](https://img.shields.io/badge/Health_Data-3FA79A?style=flat-square)
-### [EHR Chart Auditing & Transcription QC](https://github.com/YOUR-USERNAME/ehr-chart-audit-qc)
+### [EHR Chart Auditing & Transcription QC](https://github.com/ezzkessem8/ehr-chart-audit-qc)
 A QC and audit framework for clinical documentation — a medical-entity style guide, a 26-record audit log with a formula-driven error summary, and a blank chart-entry template. Built to take a 7% critical error rate under 0.5%.
 
 ![Logistics](https://img.shields.io/badge/Logistics-E8A33D?style=flat-square)
-### [Last-Mile Logistics & Address Annotation](https://github.com/YOUR-USERNAME/logistics-address-annotation)
+### [Last-Mile Logistics & Address Annotation](https://github.com/ezzkessem8/logistics-address-annotation)
 A named-entity annotation standard that turns informal Kenyan address text into dispatch-ready fields, backed by a 100-delivery EDA workbook and a rider-facing checklist with a working Excel dropdown.
 
 ![Finance](https://img.shields.io/badge/Finance-7FB069?style=flat-square)
-### [Multi-Branch Finance Tracker & Reporting System](https://github.com/YOUR-USERNAME/finance-branch-tracker)
+### [Multi-Branch Finance Tracker & Reporting System](https://github.com/ezzkessem8/finance-branch-tracker)
 A centralized Google Sheets system for a multi-branch retail business — mobile data entry, Apps Script automation, and a live per-branch dashboard that immediately surfaced two branches quietly running a deficit.
 
 ![Pharmacy](https://img.shields.io/badge/Pharmacy-A0527C?style=flat-square)
-### [Pharmacy Dispensing & Medication Safety QC](https://github.com/YOUR-USERNAME/pharmacy-drp-qc)
+### [Pharmacy Dispensing & Medication Safety QC](https://github.com/ezzkessem8/pharmacy-drp-qc)
 A drug-related problem screening framework built on the PCNE clinical classification standard — a point-of-dispensing checklist, a 28-record screening log, and a formula-driven summary of what gets caught and why.
 
 ## Background
@@ -33,6 +33,6 @@ BPharm student at Kabarak University, running a BBA at the University of the Peo
 
 ## Let's connect
 
-- 💼 LinkedIn — YOUR-LINKEDIN-URL
-- 🧑‍💻 Upwork — YOUR-UPWORK-URL
-- ✉️ YOUR-EMAIL
+- 💼 LinkedIn — https://www.linkedin.com/in/ezra-kessem-67b047413?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 🧑‍💻 Upwork — https://www.upwork.com/freelancers/~01ad6f5395c0874227?mp_source=share
+- ✉️ kiruiezra47@gmail.com
